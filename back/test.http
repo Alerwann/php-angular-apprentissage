@@ -1,0 +1,29 @@
+GET http://localhost:8000/api/aliments/noms
+
+# POST http://localhost:8000/api/aliments
+# Content-Type: application/json
+
+# {
+#     "nameAliment": "bonbon",
+#     "quantity": 15,
+#     "price":10,
+#     "quality": "verygood"
+
+#  }
+
+# PUT http://localhost:8000/api/aliments/update
+# Content-Type: application/json
+
+# {
+#     "id": 2,
+#     "nameAliment": "banane",
+#     "quantity": 10,
+#     "price": 5
+# }
+
+# DELETE  http://localhost:8000/api/aliments/delete
+# Content-Type: application/json
+
+# {
+#     "id": 4
+# }

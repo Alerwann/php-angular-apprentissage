@@ -1,0 +1,9 @@
+[
+    {
+        "id": 1,
+        "nameAliment": "Essaie",
+        "quantity": 9,
+        "quality": "good",
+        "price": 3
+    }
+]

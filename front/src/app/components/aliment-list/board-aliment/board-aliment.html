@@ -1,0 +1,27 @@
+<p class="text-2xl font-bold text-gray-800 text-center">Liste de l'inventaire</p>
+<div
+  class="grid grid-cols-4 items-center justify-between p-3 bg-gray-50 rounded-lg border border-gray-100 mb-4 text-center"
+>
+  <span class="font-medium text-gray-700">Nom</span>
+  <span class="font-medium text-gray-700">Quantité</span>
+  <span class="font-medium text-gray-700">Prix</span>
+  <span class="font-medium text-gray-700">Supprimer</span>
+  <span> </span>
+</div>
+<ul class="space-y-3">
+  @for (aliment of listAliments; track aliment.id) {
+    <li
+      class="grid grid-cols-4 items-center justify-between p-3 bg-gray-50 rounded-lg border border-gray-100 text-center"
+    >
+      <span class="font-medium text-gray-700">{{ aliment.nameAliment }}</span>
+
+      <span class="font-medium text-gray-700">{{ aliment.quantity }}</span>
+      <span class="font-medium text-gray-700">{{ aliment.price }} €</span>
+      <button class="bg-white" type="button" (click)="onDelete(aliment.id ? aliment.id : -1)">
+        🗑️
+      </button>
+    </li>
+  } @empty {
+    <p class="text-center text-gray-400 py-4">Votre frigo est vide.</p>
+  }
+</ul>

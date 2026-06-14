@@ -1,0 +1,18 @@
+@keyframes gradient-rotate {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-gradient-loop {
+  /* On force le fond à être beaucoup plus grand que le conteneur 
+     pour que le déplacement soit visible */
+  background-size: 200% 200%;
+  animation: gradient-rotate 8s ease infinite;
+}

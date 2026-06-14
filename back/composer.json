@@ -1,0 +1,10 @@
+{
+  "name": "alerwann/back",
+  "description": "essaie de site",
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "require": {}
+}

@@ -1,0 +1,36 @@
+# ==========================================
+# GLOBAUX & SYSTÈME
+# ==========================================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# ==========================================
+# FRONT-END (React / Angular)
+# ==========================================
+# On cible le sous-dossier front/
+front/node_modules/
+front/dist/
+front/.angular/
+front/.cache/
+front/npm-debug.log*
+front/yarn-error.log*
+front/.env.local
+front/.env.development.local
+
+# ==========================================
+# BACK-END (PHP)
+# ==========================================
+# On cible le sous-dossier back/
+back/vendor/
+back/.env
+back/.env.local
+back/*.db
+back/uploads/
+back/node_modules/
+
+# Fichiers de configuration spécifiques à PHPUnit ou aux frameworks (Laravel/Symfony)
+back/.phpunit.result.cache
+back/var/
